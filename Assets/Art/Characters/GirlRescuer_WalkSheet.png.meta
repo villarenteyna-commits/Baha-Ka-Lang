@@ -1,0 +1,502 @@
+fileFormatVersion: 2
+guid: 739b1dd1189de274eb085833b487cf24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3364514908094499393
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_0
+  - first:
+      213: 7367292579698936155
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_1
+  - first:
+      213: 1998830343359994366
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_2
+  - first:
+      213: 759783752216725846
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_3
+  - first:
+      213: -2183983064114366274
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_4
+  - first:
+      213: -3303926872587679000
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_5
+  - first:
+      213: 4527378308321646245
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_6
+  - first:
+      213: 7854244407187982210
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_7
+  - first:
+      213: 3890124932415433369
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_8
+  - first:
+      213: 6360482818567527643
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_9
+  - first:
+      213: 9067150201057280644
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_10
+  - first:
+      213: 4087924729842817914
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_11
+  - first:
+      213: 520857916915346552
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_12
+  - first:
+      213: -7603998195428827393
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_13
+  - first:
+      213: 5241956617153391392
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_14
+  - first:
+      213: 5593553293046171508
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_15
+  - first:
+      213: 905936190634074073
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_16
+  - first:
+      213: -3931470324164288462
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_17
+  - first:
+      213: -7818280190640567333
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_18
+  - first:
+      213: 5213011905109540584
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_19
+  - first:
+      213: 7804705990009477914
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_20
+  - first:
+      213: -2043560102502876344
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_21
+  - first:
+      213: 3995842517631817505
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_22
+  - first:
+      213: -6866385030908126905
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_23
+  - first:
+      213: -2816071061470867944
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_24
+  - first:
+      213: 5378627820789991640
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_25
+  - first:
+      213: 1425833341839754297
+    second: ChatGPT Image Sep 26, 2026, 01_56_49 PM_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1026
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4021ab7c04c48546bb2049d56d6a32c
+      internalID: -1732721416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1026
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57af3dfc7c36f394cbcb5b6be3188df1
+      internalID: 955683492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_2
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1026
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1563a160a65e074fb13e72d58286b87
+      internalID: -1995927166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 685
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 514a5204786295f4ab4ce2090a0c07a9
+      internalID: -1733679372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_4
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 685
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10f3e1ba9e9e524ab6baef18fd68b50
+      internalID: 785596818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_5
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 685
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94d6b24f5e22b584e928145cd10c0005
+      internalID: -393007701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbec945897710344cb44c23138fe8147
+      internalID: 1992118345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_7
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 344
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8116eeda139d5544ca2e44e395fa6230
+      internalID: -1228497060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_8
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 344
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c0c1583edb36b4da7dd7294a374a5f
+      internalID: -1332199066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a684ecee1702b488d3a26c722cfc4a
+      internalID: 1987384125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_10
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 3
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98295822a018b3a4bb4002f7548fbc63
+      internalID: 1351859949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GirlRescuer_WalkSheet_11
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 3
+        width: 383
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3f6115e447b79439675978dd617296
+      internalID: 616335199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46cb3d7115d531243804b919db25e3c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":383.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GirlRescuer_WalkSheet_0: -1732721416
+      GirlRescuer_WalkSheet_1: 955683492
+      GirlRescuer_WalkSheet_10: 1351859949
+      GirlRescuer_WalkSheet_11: 616335199
+      GirlRescuer_WalkSheet_2: -1995927166
+      GirlRescuer_WalkSheet_3: -1733679372
+      GirlRescuer_WalkSheet_4: 785596818
+      GirlRescuer_WalkSheet_5: -393007701
+      GirlRescuer_WalkSheet_6: 1992118345
+      GirlRescuer_WalkSheet_7: -1228497060
+      GirlRescuer_WalkSheet_8: -1332199066
+      GirlRescuer_WalkSheet_9: 1987384125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
