@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Student** | Louisse Glaze C. Villarente *(add student number)* |
+| **Student** | Louisse Glaze C. Villarente |
 | **Game title** | Baha Ka Lang: Bayanihan Rescue |
 | **Theme** | Disaster Risk Reduction and Management |
 | **Platform** | Android (landscape) |
 | **Engine version** | Unity 6000.5.8f1 (Universal Render Pipeline 2D) |
-| **Repository** | *(add GitHub link)* |
+| **Repository** | (add GitHub link)*](https://github.com/villarenteyna-commits/Baha-Ka-Lang.git) |
 | **Current commit ID** | *(add after final commit / tag)* |
 
 ## About the game
