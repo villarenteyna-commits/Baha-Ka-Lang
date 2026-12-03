@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Student** | Louisse Glaze C. Villarente *(add student number)* |
+| **Student** | Louisse Glaze C. Villarente (23-11023) |
 | **Game title** | Baha Ka Lang: Bayanihan Rescue |
 | **Theme** | Disaster Risk Reduction and Management |
 | **Platform** | Android (landscape) |
 | **Engine version** | Unity 6000.5.8f1 (Universal Render Pipeline 2D) |
-| **Repository** | *(add GitHub link)* |
-| **Current commit ID** | *(add after final commit / tag)* |
+| **Repository** | https://github.com/villarenteyna-commits/Baha-Ka-Lang |
+| **Release** | v2.0 (tag `v2.0`, APK attached to the GitHub release) |
 
 ## About the game
 You are a rescuer in a flooded Filipino barangay. Rescue all residents and collect all relief supplies, picking up trash along the way, then follow the EVACUATION sign to the evacuation center. Avoid debris, whirlpools, and live electric wires: each hit costs 1 health. At 0 health it's Game Over.
@@ -25,7 +25,8 @@ To run from source: open the project in Unity Hub with Unity 6000.5.8f1 and pres
 - **PC/Editor:** WASD or arrow keys.
 
 ## Features
-- Main Menu, How to Play, Game, Mission Complete (with rank) and Game Over scenes
+- Main Menu with one uniform button column: Start Mission, How to Play, Player, Settings, Leaderboard, Credits, Exit
+- How to Play, Game, Mission Complete (with rank) and Game Over scenes
 - Score, health, rescued/supplies/trash counters, pop-up messages
 - Pause menu with Resume, Restart and Main Menu
 - **Player profile:** player name, high score, games played, missions completed (saved on device)

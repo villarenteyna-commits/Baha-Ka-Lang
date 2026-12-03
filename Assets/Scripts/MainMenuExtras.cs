@@ -50,7 +50,12 @@ public class MainMenuExtras : MonoBehaviour
     {
         canvas = UIFactory.CreateRootInSceneCanvas("MainMenuExtras");
 
-        BuildCornerButtons();
+        // Put the new buttons in the same column and style as
+        // START MISSION / HOW TO PLAY / EXIT. If those buttons are
+        // missing for some reason, fall back to corner buttons.
+        if (!ArrangeMenuColumn())
+            BuildCornerButtons();
+
         BuildGreeting();
 
         playerPopup = BuildPlayerPopup();
@@ -62,7 +67,118 @@ public class MainMenuExtras : MonoBehaviour
         RefreshGreeting();
     }
 
-    // ---------- Corner buttons and greeting ----------
+    // ---------- Main menu button column ----------
+
+    // Layout of the menu column (Canvas reference size 1920x1080).
+    // The column is measured from the BOTTOM of the screen, so it fits
+    // on wide phones (20:9) as well as 16:9 screens.
+    private const float ColumnBottomY = 82f;  // center of EXIT, from the bottom
+    private const float ColumnStep = 54f;     // space between buttons
+    private const float ButtonWidth = 480f;
+    private const float ButtonHeight = 50f;
+    private const float ButtonFontSize = 38f;
+
+    // Makes one uniform column:
+    // START MISSION, HOW TO PLAY, PLAYER, SETTINGS, LEADERBOARD, CREDITS, EXIT
+    // The new buttons are copies of START MISSION, so they use exactly
+    // the same font, color, size and click sound.
+    private bool ArrangeMenuColumn()
+    {
+        Transform sceneCanvas = canvas.parent;
+        RectTransform play = sceneCanvas.Find("PlayButtton") as RectTransform;
+        RectTransform howTo = sceneCanvas.Find("InstructionsButton") as RectTransform;
+        RectTransform exit = sceneCanvas.Find("ExitButton") as RectTransform;
+
+        if (play == null || howTo == null || exit == null)
+            return false;
+
+        // Make the title logo a little smaller and higher to make room.
+        RectTransform logo = sceneCanvas.Find("TitleLogo") as RectTransform;
+        if (logo != null)
+        {
+            logo.sizeDelta *= 0.8f;
+            logo.anchoredPosition = new Vector2(logo.anchoredPosition.x, -305f);
+        }
+
+        RectTransform player = CopyMenuButton(play, "PLAYER", () => RequestOpen(playerPopup));
+        RectTransform settings = CopyMenuButton(play, "SETTINGS", () => RequestOpen(settingsPopup));
+        RectTransform leaderboard = CopyMenuButton(play, "LEADERBOARD", () => RequestOpen(leaderboardPopup));
+        RectTransform credits = CopyMenuButton(play, "CREDITS", () => RequestOpen(creditsPopup));
+
+        RectTransform[] column = { play, howTo, player, settings, leaderboard, credits, exit };
+
+        for (int i = 0; i < column.Length; i++)
+        {
+            // Keep the original three buttons in the same parent as the new
+            // ones so they all line up and draw below the popups.
+            column[i].SetParent(canvas, false);
+
+            // Last button (EXIT) is lowest; each one above is ColumnStep higher.
+            int fromBottom = column.Length - 1 - i;
+            PlaceMenuButton(column[i], ColumnBottomY + fromBottom * ColumnStep);
+        }
+
+        return true;
+    }
+
+    private RectTransform CopyMenuButton(RectTransform source, string label, UnityEngine.Events.UnityAction onClick)
+    {
+        GameObject copy = Instantiate(source.gameObject, canvas);
+        copy.name = label + "Button";
+
+        Button button = copy.GetComponent<Button>();
+
+        // Turn off START MISSION's PlayGame() call that was copied with it,
+        // then add this button's own action. (ButtonSound still plays.)
+        for (int i = 0; i < button.onClick.GetPersistentEventCount(); i++)
+            button.onClick.SetPersistentListenerState(i, UnityEngine.Events.UnityEventCallState.Off);
+
+        button.onClick.AddListener(onClick);
+
+        TMP_Text text = copy.GetComponentInChildren<TMP_Text>();
+        if (text != null)
+            text.text = label;
+
+        return (RectTransform)copy.transform;
+    }
+
+    // Gives every menu button the same size, position and text layout.
+    private void PlaceMenuButton(RectTransform button, float y)
+    {
+        button.anchorMin = button.anchorMax = new Vector2(0.5f, 0f);
+        button.pivot = new Vector2(0.5f, 0.5f);
+        button.sizeDelta = new Vector2(ButtonWidth, ButtonHeight);
+        button.anchoredPosition = new Vector2(0f, y);
+
+        // Invisible but still clickable over the whole button area.
+        Image image = button.GetComponent<Image>();
+        if (image != null)
+        {
+            Color c = image.color;
+            image.color = new Color(c.r, c.g, c.b, 0f);
+            image.enabled = true;
+        }
+
+        TMP_Text text = button.GetComponentInChildren<TMP_Text>();
+        if (text != null)
+        {
+            RectTransform t = text.rectTransform;
+            t.anchorMin = Vector2.zero;
+            t.anchorMax = Vector2.one;
+            t.offsetMin = Vector2.zero;
+            t.offsetMax = Vector2.zero;
+            text.enableAutoSizing = false;
+            text.fontSize = ButtonFontSize;
+            text.alignment = TextAlignmentOptions.Center;
+
+            // Thin dark outline so every label stays readable over the
+            // bright water and waves of the background.
+            text.outlineWidth = 0.18f;
+            text.outlineColor = new Color32(10, 40, 48, 255);
+        }
+    }
+
+    // ---------- Corner buttons (fallback) and greeting ----------
 
     private void BuildCornerButtons()
     {
