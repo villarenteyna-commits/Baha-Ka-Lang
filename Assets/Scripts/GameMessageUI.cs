@@ -18,11 +18,16 @@ public class GameMessageUI : MonoBehaviour
 
     private void Start()
     {
-        messagePanel.SetActive(false);
+        if (messagePanel != null)
+            messagePanel.SetActive(false);
     }
 
     public void ShowMessage(string message, float duration = 2.5f)
     {
+        // Error handling: do nothing if the UI is not assigned.
+        if (messagePanel == null || messageText == null)
+            return;
+
         if (messageCoroutine != null)
         {
             StopCoroutine(messageCoroutine);

@@ -14,6 +14,12 @@ public class MissionReportUI : MonoBehaviour
 
     private void DisplayMissionReport()
     {
+        if (reportText == null || rankText == null)
+        {
+            Debug.LogWarning("MissionReportUI: Report Text or Rank Text is not assigned.");
+            return;
+        }
+
         reportText.text =
             "Residents Rescued: " +
             GameManager.FinalResidents + "/" +
@@ -36,7 +42,9 @@ public class MissionReportUI : MonoBehaviour
         rankText.text = GetFinalRank();
     }
 
-    private string GetFinalRank()
+    // Public + static so GameManager can also use it when
+    // saving the run to the leaderboard.
+    public static string GetFinalRank()
     {
         int trash = GameManager.FinalTrash;
         int hazards = GameManager.FinalHazardsTouched;

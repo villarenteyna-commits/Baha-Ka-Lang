@@ -45,7 +45,27 @@ public class AudioManager : MonoBehaviour
 
         soundSource.loop = false;
         soundSource.playOnAwake = false;
-        soundSource.volume = soundVolume;
+
+        // Use the player's saved Settings volume and update it
+        // whenever the Settings sliders change.
+        ApplySettingsVolume();
+        GameSettings.OnSettingsChanged += ApplySettingsVolume;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            GameSettings.OnSettingsChanged -= ApplySettingsVolume;
+    }
+
+    // Final volume = volume set in the Inspector x player's Settings slider.
+    private void ApplySettingsVolume()
+    {
+        if (musicSource != null)
+            musicSource.volume = musicVolume * GameSettings.MusicVolume;
+
+        if (soundSource != null)
+            soundSource.volume = soundVolume * GameSettings.SoundVolume;
     }
 
     private void Start()

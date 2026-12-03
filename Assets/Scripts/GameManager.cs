@@ -25,6 +25,7 @@ public class GameManager : MonoBehaviour
     private int collectedTrash;
     private int hazardsTouched;
     private int currentHealth;
+    private bool gameEnded; // stops Game Over / Complete from running twice
 
     // Results kept when MissionComplete scene opens
     public static int FinalScore { get; private set; }
@@ -66,15 +67,27 @@ public class GameManager : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
+        if (gameEnded)
+            return;
+
         hazardsTouched++;
 
         currentHealth -= damage;
         currentHealth = Mathf.Max(currentHealth, 0);
 
+        // Phone vibration as feedback (can be turned off in Settings).
+        Haptics.Vibrate();
+
         UpdateDisplay();
 
         if (currentHealth <= 0)
         {
+            gameEnded = true;
+
+            // Save this run to the player profile and leaderboard.
+            SaveFinalResults();
+            PlayerDataManager.RecordRun(score, "GAME OVER", false);
+
             SceneManager.LoadScene("GameOver");
         }
     }
@@ -86,6 +99,27 @@ public class GameManager : MonoBehaviour
     }
 
     public void CompleteMission()
+    {
+        if (gameEnded)
+            return;
+
+        gameEnded = true;
+
+        SaveFinalResults();
+
+        // Save this run to the player profile and leaderboard.
+        PlayerDataManager.RecordRun(
+            score,
+            MissionReportUI.GetFinalRank(),
+            true
+        );
+
+        SceneManager.LoadScene("MissionComplete");
+    }
+
+    // Copies the results into static values so the next scene
+    // (MissionComplete or GameOver) can read them.
+    private void SaveFinalResults()
     {
         FinalScore = score;
 
@@ -100,21 +134,25 @@ public class GameManager : MonoBehaviour
 
         FinalHazardsTouched = hazardsTouched;
         FinalHealth = currentHealth;
-
-        SceneManager.LoadScene("MissionComplete");
     }
 
     private void UpdateDisplay()
     {
-        scoreText.text = "SCORE: " + score;
+        // Error handling: skip any text box that is not assigned
+        // in the Inspector instead of crashing the game.
+        if (scoreText != null)
+            scoreText.text = "SCORE: " + score;
 
-        rescuedText.text =
-            "RESCUED: " + rescuedResidents + "/" + requiredResidents;
+        if (rescuedText != null)
+            rescuedText.text =
+                "RESCUED: " + rescuedResidents + "/" + requiredResidents;
 
-        suppliesText.text =
-            "SUPPLIES: " + collectedSupplies + "/" + requiredSupplies;
+        if (suppliesText != null)
+            suppliesText.text =
+                "SUPPLIES: " + collectedSupplies + "/" + requiredSupplies;
 
-        healthText.text = "HEALTH: " + currentHealth;
+        if (healthText != null)
+            healthText.text = "HEALTH: " + currentHealth;
 
         if (trashText != null)
         {
